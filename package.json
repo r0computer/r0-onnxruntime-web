@@ -1,0 +1,41 @@
+{
+  "name": "@r0computer/onnxruntime-web",
+  "version": "1.31.1",
+  "description": "WebAssembly runtime for ONNX models in the browser (single-file SIMD and threads build, no other dependencies). Used by r0 for on-device voice input.",
+  "license": "MIT",
+  "dependencies": {},
+  "overrides": {
+    "ws": "^8.20.1"
+  },
+  "main": "dist/ort.wasm.min.mjs",
+  "exports": {
+    ".": {
+      "types": "./types.d.ts",
+      "import": "./dist/ort.wasm.min.mjs"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "types": "types.d.ts",
+  "module": "dist/ort.wasm.min.mjs",
+  "files": [
+    "dist",
+    "types.d.ts",
+    "LICENSE",
+    "ThirdPartyNotices.txt",
+    "README.md"
+  ],
+  "keywords": [
+    "ONNX",
+    "ONNXRuntime",
+    "ONNX Runtime"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-onnxruntime-web.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
